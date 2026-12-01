@@ -1,2 +1,72 @@
-# estudos-qa
-Anotações e práticas de QA
+
+#  Estudos de QA (Quality Assurance)
+
+Repositório dedicado aos meus estudos, anotações, casos de teste e bug reports na área de Qualidade e Testes de Software.
+
+---
+
+##  Dia 1 — Fundamentos: O que é Teste de Software?
+**Fonte de estudo:** Aula introdutória com Julio de Lima
+
+### 1. Diferentes visões sobre Testar
+Não existe uma definição única de teste de software; cada abordagem complementa a atuação do QA no dia a dia:
+* **Visão Destrutiva (Glenford Myers):** exercitar o software com entradas inválidas ou inesperadas para revelar falhas e inconsistências antes que cheguem ao usuário.
+* **Visão Exploratória e de Aprendizado (Michael Bolton):** avaliar o produto aprendendo sobre ele por meio da exploração, observação, inferência, experimentação e anotações contínuas.
+* **Visão Formal / Requisitos (ISTQB):** verificar se o software atende ao seu propósito, às regras de negócio e aos requisitos especificados, detectando defeitos.
+* **Visão de Expectativas:** garantir que o produto atende às expectativas do time (desenvolvedores, PO, analistas) e do cliente final.
+
+### 2. Base de qualquer sistema: Entrada → Processamento → Saída
+Antes de sair testando ou tentando quebrar uma funcionalidade, é fundamental mapear:
+1. **Entradas:** quais dados (enviados por pessoas ou por outros sistemas) alimentam a aplicação.
+2. **Processamento:** como o código transforma esses dados seguindo as regras de negócio.
+3. **Saída:** qual resposta ou comportamento é esperado ao final.
+
+### 3. Pontos-chave para o dia a dia
+* **Inconsistências:** termos como *bug*, defeito, falha ou *issue* apontam para comportamentos fora do esperado — o foco principal é identificar e relatar com clareza.
+* **Testes estáticos e dinâmicos:** testar não envolve apenas executar o sistema na prática, mas também revisar requisitos, documentos e estruturas antes mesmo do código rodar.
+* **Qualidade é responsabilidade do time todo:** o QA atua como facilitador e especialista crítico, mas a qualidade pertence à equipe inteira.
+* **Mantra de evolução:** *Obter conhecimento → Aplicar na prática → Viver os problemas reais.*
+
+*  ### 4. Verificação vs. Validação
+Dois conceitos complementares na garantia da qualidade de software:
+
+| Critério | Verificação | Validação |
+| :--- | :--- | :--- |
+| **Pergunta-chave** | *"Estamos construindo o produto certo (conforme o especificado)?"* | *"Estamos construindo o produto que o usuário realmente precisa?"* |
+| **Foco** | Conformidade com requisitos, regras de negócio, documentação e padrões técnicos. | Utilidade real, experiência e atendimento às expectativas do cliente/usuário final. |
+| **Como acontece** | Revisão de documentos, análise de código e testes estáticos (muitas vezes sem executar o software). | Execução do sistema na prática (testes dinâmicos, homologação, testes de aceitação). |
+
+### 5. Ciclo de Vida de um Bug
+O caminho que uma inconsistência percorre desde a descoberta até a resolução definitiva:
+
+1. **Novo (New):** O QA identifica o problema, registra o *bug report* com evidências e passos para reproduzir.
+2. **Aberto / Atribuído (Open / Assigned):** O time analisa o relato, valida a prioridade e direciona para o desenvolvedor responsável corrigir.
+3. **Em Correção (In Progress):** O desenvolvedor investiga a causa raiz e implementa a correção no código.
+4. **Pronto para Reteste (Fixed / Ready for QA):** A correção é enviada para o ambiente de testes e o QA é acionado para verificar.
+5. **Reteste (Retest):** O QA executa novamente o cenário do bug (e testes ao redor para garantir que nada mais quebrou).
+   * *Se o erro persistir:* o bug volta para **Reaberto (Reopened)**.
+   * *Se estiver funcionando:* segue para o fechamento.
+6. **Fechado (Closed):** Correção validada com sucesso e defeito encerrado.
+
+*(Obs.: dependendo do contexto, um bug também pode ser marcado como **Rejeitado**, **Duplicado** ou **Adiado** caso não seja um erro real ou fique para uma versão futura.)*
+
+---
+
+##  Dia 2 — Cenários de Teste, Casos de Teste e Primeira Suíte Prática
+**Fonte de estudo:** Aulas sobre Casos de Teste Funcionais (Julio de Lima) + Prática real no Gmail
+
+### 1. Cenário de Teste vs. Caso de Teste
+* **Cenário de Teste (O QUE testar):** visão de alto nível que descreve uma funcionalidade ou jornada do usuário a ser validada (ex.: *Validar login com credenciais válidas*).
+* **Caso de Teste (COMO testar):** instrução detalhada e reproduzível para validar uma condição específica, contendo:
+  * **Objetivo** e **Pré-condições**
+  * **Dados de Entrada**
+  * **Passo a Passo**
+  * **Resultado Esperado** e **Status** (Passou / Falhou)
+
+### 2. Cenários Positivos vs. Cenários Negativos
+* **Cenário Positivo (Caminho Feliz):** testa o fluxo principal usando dados válidos para confirmar que o sistema entrega o resultado esperado quando tudo ocorre corretamente.
+* **Cenário Negativo (Caminho de Erro):** testa o sistema com dados inválidos, ausentes ou inesperados para garantir que ele bloqueia ações indevidas e orienta o usuário com mensagens claras.
+
+### 3. Prática Realizada no Portfólio
+* Criação e execução da minha primeira suíte de testes funcionais (5 casos de teste — 1 positivo e 4 negativos) aplicada ao fluxo de autenticação em duas etapas do Gmail:
+  * 📄 [Suíte de Testes: Funcionalidade de Login (Gmail)](./casos-de-teste-login.md)
