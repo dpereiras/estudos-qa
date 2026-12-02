@@ -66,7 +66,7 @@ Após desvincular o dispositivo da conta anterior e seguir o fluxo oficial da Ce
 ## [BUG-03] Botão "Devolver" não responde ao toque em livros emprestados (App MEC Livros)
 
 * **Aplicativo / Módulo:** MEC Livros (Mobile) — Meus Empréstimos / Devolução de Obra
-* **Ambiente:** Android [preencher versão] | Versão do App: [preencher]
+* **Ambiente:** Android 16 | Versão do App: 1.0.11
 * **Severidade:** Média (Impede a devolução antecipada voluntária, obrigando o usuário a aguardar o vencimento automático do prazo; possui contorno temporal, mas trava a liberação do exemplar para outros leitores)
 * **Prioridade:** Média (Prejudica a rotatividade do acervo digital e a usabilidade da gestão de empréstimos)
 
