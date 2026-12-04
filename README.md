@@ -78,3 +78,15 @@ O caminho que uma inconsistência percorre desde a descoberta até a resolução
 ###  Dia 4 — Técnicas de Teste e Ciclo de Vida do Bug
 * **Conceitos estudados:** Particionamento de Equivalência (PE), Análise de Valor Limite (AVL) e **Bug Life Cycle** (estudos apoiados no canal *Learn and Enjoy*).
 * **Prática aplicada:** Criação do arquivo [`test-techniques.md`](./test-techniques.md) com tabela de classes de equivalência e valores limite para o limite de caracteres da caixa de publicação do X (1 a 280 caracteres), fluxo do ciclo de vida do bug e conexão prática com os relatos do [`bug-reports.md`](./bug-reports.md).
+
+###  Dia 5 — Smoke, Sanity e Regression Testing
+* **Conceitos estudados:** Diferenças, objetivos e momentos de aplicação de **Smoke Testing** (*Build Verification*), **Sanity Testing** e **Regression Testing**.
+* **Prática aplicada:** Criação do arquivo [`regression-and-smoke.md`](./regression-and-smoke.md) com tabela comparativa, checklist de *Smoke Test* para o fluxo crítico de login e publicação no X e cenários práticos de *Sanity* e *Regression Test* conectados ao [`bug-reports.md`](./bug-reports.md).
+
+  
+---
+
+## Resumo da Semana 1
+* **Fundamentos e Documentação:** Estrutura de cenários e casos de teste manuais aplicados a fluxos reais (login do Gmail).
+* **Gestão de Defeitos:** Escrita de *Bug Reports* completos com passos para reproduzir, resultado esperado vs. atual, severidade, prioridade e *Bug Life Cycle*.
+* **Técnicas e Estratégias de Teste:** Particionamento de Equivalência, Análise de Valor Limite, *Smoke*, *Sanity* e *Regression Testing*.
