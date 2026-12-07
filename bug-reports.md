@@ -87,3 +87,33 @@ Ao tocar no botão de devolução, o sistema deveria exibir uma confirmação (o
 
 ### Evidências
 *![Evidência Bug 03](Screenshot_20261202_155644_MECLivros~2.jpg) 
+
+---
+
+---
+
+## `[BUG-04]` Erro ao realizar pesquisa utilizando o caractere `#` na barra de busca
+
+* **Aplicativo / Plataforma:** Shopee (App Android)
+* **Módulo / Funcionalidade:** Barra de Pesquisa (Busca de Produtos)
+* **Severidade:** Baixa (Low) — *não impede o uso principal do app, mas falha ao tratar um caractere comum usado em hashtags/códigos de produto.*
+* **Prioridade:** Baixa (Low) — *impacta apenas buscas que utilizam o caractere `#` isoladamente ou sem tratamento.*
+
+### Pré-condições
+* Aplicativo da Shopee instalado e aberto em um dispositivo Android com acesso à internet.
+
+### Passos para Reproduzir
+1. Abrir o aplicativo da Shopee no Android.
+2. Tocar na barra de pesquisa na tela inicial.
+3. Digitar o caractere `#` (ou uma pesquisa contendo `#`).
+4. Confirmar a busca tocando no ícone de lupa / botão de pesquisar no teclado.
+
+### Resultado Atual
+* O aplicativo exibe uma mensagem de erro na tela em vez de retornar resultados ou a tela padrão de busca sem correspondência.
+
+### Resultado Esperado
+* O aplicativo deveria realizar a busca normalmente por anúncios que contenham o termo pesquisado ou exibir a mensagem padrão de *"Nenhum resultado encontrado"* caso não existam itens correspondentes — assim como ocorre com outros caracteres especiais (`@`, `$`, `%`).
+
+
+
+
