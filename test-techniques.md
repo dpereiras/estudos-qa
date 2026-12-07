@@ -88,3 +88,7 @@ Abaixo está como o **Ciclo de Vida do Bug** se aplicaria aos três bugs documen
 * **`[BUG-03]` (MEC Livros — botão "Devolver" sem resposta):**
   * Seguiria o fluxo padrão: **New / Open** → **Assigned** → **In Progress**.
   * Quando o time publicasse uma nova versão corrigindo o clique/ação do botão, eu faria o **Retest** no aplicativo: tentaria devolver um livro emprestado antes do prazo. Se o empréstimo fosse encerrado corretamente, o status iria para **Closed**; se o botão continuasse sem responder, seria **Reopened**.
+
+ * **`[BUG-04]` (Shopee — erro ao pesquisar com o caractere `#`):**
+  * Registrado como **New / Open** após sessão de teste exploratório e priorizado com baixa urgência na triagem.
+  * Caso seja corrigido, seguirá para **Assigned** → **In Progress** (aplicando codificação/sanitização adequada na busca) e depois para **Retest**, onde eu repetiria a busca com `#` para confirmar se retorna resultados ou a mensagem padrão sem erro antes de mover para **Closed**.
