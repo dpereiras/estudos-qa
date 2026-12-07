@@ -4,6 +4,7 @@
 Repositório dedicado aos meus estudos, anotações, casos de teste e bug reports na área de Qualidade e Testes de Software.
 
 ---
+## Semana 1
 
 ##  Dia 1 — Fundamentos: O que é Teste de Software?
 **Fonte de estudo:** Aula introdutória com Julio de Lima
@@ -96,3 +97,13 @@ O caminho que uma inconsistência percorre desde a descoberta até a resolução
 * **Fundamentos e Documentação:** Estrutura de cenários e casos de teste manuais aplicados a fluxos reais (login do Gmail).
 * **Gestão de Defeitos:** Escrita de *Bug Reports* completos com passos para reproduzir, resultado esperado vs. atual, severidade, prioridade e *Bug Life Cycle*.
 * **Técnicas e Estratégias de Teste:** Particionamento de Equivalência, Análise de Valor Limite, *Smoke*, *Sanity* e *Regression Testing*.
+
+---
+
+## Semana 2
+
+##  Dia 6 — Testes Exploratórios e Heurísticas
+* **Conceitos estudados:** *Exploratory Testing*, *Time-boxing* (*Session-Based Test Management*), elaboração de *Test Charter* e heurísticas de teste (*Zero-Um-Muitos*, limites de entrada e interrupções).
+* **Prática aplicada:** Sessão cronometrada de 40 minutos explorando a barra de pesquisa e filtros do aplicativo **Shopee (Android)** documentada em [`exploratory-testing.md`](./exploratory-testing.md), resultando no registro do **`[BUG-04]`** no [`bug-reports.md`](./bug-reports.md) e na atualização do fluxo de acompanhamento em [`test-techniques.md`](./test-techniques.md).
+
+  
