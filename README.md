@@ -106,4 +106,9 @@ O caminho que uma inconsistência percorre desde a descoberta até a resolução
 * **Conceitos estudados:** *Exploratory Testing*, *Time-boxing* (*Session-Based Test Management*), elaboração de *Test Charter* e heurísticas de teste (*Zero-Um-Muitos*, limites de entrada e interrupções).
 * **Prática aplicada:** Sessão cronometrada de 40 minutos explorando a barra de pesquisa e filtros do aplicativo **Shopee (Android)** documentada em [`exploratory-testing.md`](./exploratory-testing.md), resultando no registro do **`[BUG-04]`** no [`bug-reports.md`](./bug-reports.md) e na atualização do fluxo de acompanhamento em [`test-techniques.md`](./test-techniques.md).
 
-  
+---
+
+##  Dia 7 — Testes de UI e Usabilidade (QA + UX)
+* **Conceitos estudados:** Diferença entre testes funcionais e testes de UI/Usabilidade, alinhamento, contraste, teclado virtual, retorno visual e acessibilidade mobile.
+* **Prática aplicada:** Criação do arquivo [`ui-ux-testing.md`](./ui-ux-testing.md) com checklist de UI e UX executado no aplicativo **TikTok (Android)**, identificando falha de adaptação à escala de fonte do sistema e registrando o **`[BUG-05]`** no [`bug-reports.md`](./bug-reports.md).
+
