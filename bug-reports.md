@@ -114,6 +114,31 @@ Ao tocar no botão de devolução, o sistema deveria exibir uma confirmação (o
 ### Resultado Esperado
 * O aplicativo deveria realizar a busca normalmente por anúncios que contenham o termo pesquisado ou exibir a mensagem padrão de *"Nenhum resultado encontrado"* caso não existam itens correspondentes — assim como ocorre com outros caracteres especiais (`@`, `$`, `%`).
 
+---
+
+## `[BUG-05]` Tamanho da fonte do aplicativo não acompanha a escala de fonte do sistema Android
+
+* **Aplicativo / Plataforma:** TikTok (App Android)
+* **Módulo / Funcionalidade:** Interface Geral / Acessibilidade (Escala de Texto do Sistema)
+* **Severidade:** Baixa (Low) — *não impede o funcionamento central do aplicativo, mas compromete a acessibilidade de leitura para usuários que dependem de textos maiores.*
+* **Prioridade:** Baixa / Média (Low–Medium) — *relevante sob a ótica de inclusão e acessibilidade (UX), embora com impacto funcional pontual.*
+
+### Pré-condições
+* Aplicativo do TikTok instalado em um dispositivo Android com acesso à internet.
+
+### Passos para Reproduzir
+1. Acessar as configurações do sistema Android e alterar o **Tamanho da fonte** (ex.: aumentar para uma escala maior).
+2. Abrir o aplicativo do TikTok.
+3. Observar os textos exibidos no feed, menus e rótulos da interface.
+
+### Resultado Atual
+* Ao alterar o tamanho da fonte no sistema Android, o tamanho das fontes dentro do aplicativo do TikTok permanece inalterado.
+
+### Resultado Esperado
+* Os textos da interface deveriam respeitar ou refletir a escala de fonte configurada no sistema operacional Android, facilitando a leitura de usuários com necessidade de fontes ampliadas.
+
+### Observações Técnicas (Análise de QA + UX)
+* O comportamento sugere que os componentes visuais do aplicativo utilizam tamanhos de fonte fixos ou não reagem dinamicamente à alteração da escala de fonte do sistema operacional durante a execução/sessão, impactando a acessibilidade mobile.
 
 
 
