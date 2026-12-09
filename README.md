@@ -112,3 +112,8 @@ O caminho que uma inconsistência percorre desde a descoberta até a resolução
 * **Conceitos estudados:** Diferença entre testes funcionais e testes de UI/Usabilidade, alinhamento, contraste, teclado virtual, retorno visual e acessibilidade mobile.
 * **Prática aplicada:** Criação do arquivo [`ui-ux-testing.md`](./ui-ux-testing.md) com checklist de UI e UX executado no aplicativo **TikTok (Android)**, identificando falha de adaptação à escala de fonte do sistema e registrando o **`[BUG-05]`** no [`bug-reports.md`](./bug-reports.md).
 
+---
+
+##  Dia 8 — Fundamentos de API REST e JSON
+* **Conceitos estudados:** Arquitetura cliente-servidor, métodos HTTP (`GET`, `POST`, `PUT`, `PATCH`, `DELETE`), estrutura de dados JSON e códigos de status HTTP (`2xx`, `4xx`, `5xx`).
+* **Prática aplicada:** Criação do guia [`api-basics.md`](./api-basics.md) com exemplos reais de requisições e respostas JSON comentadas da API pública ViaCEP.
