@@ -117,3 +117,9 @@ O caminho que uma inconsistência percorre desde a descoberta até a resolução
 ##  Dia 8 — Fundamentos de API REST e JSON
 * **Conceitos estudados:** Arquitetura cliente-servidor, métodos HTTP (`GET`, `POST`, `PUT`, `PATCH`, `DELETE`), estrutura de dados JSON e códigos de status HTTP (`2xx`, `4xx`, `5xx`).
 * **Prática aplicada:** Criação do guia [`api-basics.md`](./api-basics.md) com exemplos reais de requisições e respostas JSON comentadas da API pública ViaCEP.
+
+---
+
+##  Dia 9 — Testes de API na Prática
+* **Conceitos estudados:** Pilares de validação de API (Endpoint, Parâmetros, Status Code HTTP e Contrato/Conteúdo JSON) e aplicação de cenários positivos e negativos.
+* **Prática aplicada:** Expansão do arquivo [`api-basics.md`](./api-basics.md) com a execução e documentação de **5 casos de teste de API (`[API-01]` a `[API-05]`)** nas APIs públicas ViaCEP e JSONPlaceholder.
