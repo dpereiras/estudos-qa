@@ -123,3 +123,16 @@ O caminho que uma inconsistência percorre desde a descoberta até a resolução
 ##  Dia 9 — Testes de API na Prática
 * **Conceitos estudados:** Pilares de validação de API (Endpoint, Parâmetros, Status Code HTTP e Contrato/Conteúdo JSON) e aplicação de cenários positivos e negativos.
 * **Prática aplicada:** Expansão do arquivo [`api-basics.md`](./api-basics.md) com a execução e documentação de **5 casos de teste de API (`[API-01]` a `[API-05]`)** nas APIs públicas ViaCEP e JSONPlaceholder.
+
+---
+
+##  Dia 10 — Automação de Testes, Pirâmide de Testes e Revisão
+* **Conceitos estudados:** Pirâmide de Testes (Unitários, Integração/API e E2E), critérios de priorização para automação e complementaridade entre QA manual e automatizado.
+* **Prática aplicada:** Criação do guia [`test-automation-concepts.md`](./test-automation-concepts.md) .
+
+  ---
+
+  ## Resumo da Semana 2
+* **Testes Exploratórios e UI/UX:** Sessões estruturadas com *Test Charter* e *time-boxing* no app Shopee, além de checklists visuais e de acessibilidade aplicados ao TikTok (Android).
+* **Testes de API e JSON:** Fundamentos da arquitetura cliente-servidor, métodos HTTP, status codes e execução prática de casos de teste validando contratos JSON nas APIs públicas ViaCEP e JSONPlaceholder.
+* **Estratégia de Automação:** Conceitos da Pirâmide de Testes (Unitários, Integração/API e E2E) e critérios de decisão para priorizar fluxos automatizados versus validação manual.
