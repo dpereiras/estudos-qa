@@ -136,3 +136,11 @@ O caminho que uma inconsistência percorre desde a descoberta até a resolução
 * **Testes Exploratórios e UI/UX:** Sessões estruturadas com *Test Charter* e *time-boxing* no app Shopee, além de checklists visuais e de acessibilidade aplicados ao TikTok (Android).
 * **Testes de API e JSON:** Fundamentos da arquitetura cliente-servidor, métodos HTTP, status codes e execução prática de casos de teste validando contratos JSON nas APIs públicas ViaCEP e JSONPlaceholder.
 * **Estratégia de Automação:** Conceitos da Pirâmide de Testes (Unitários, Integração/API e E2E) e critérios de decisão para priorizar fluxos automatizados versus validação manual.
+
+---
+
+## Semana 3
+
+## Dias 11 e 12 — Estratégia de Automação, Seletores, BDD/Gherkin e Estrutura E2E
+* **Conceitos estudados:** Escolha de seletores resilientes (`data-testid`, `id`, semântica vs. XPath/CSS frágeis), asserções, combate a *Flaky Tests*, sintaxe Gherkin (`Dado / Quando / Então`) e estrutura de scripts E2E no padrão AAA (*Arrange, Act, Assert*).
+* **Prática aplicada:** Criação do guia [`automation-locator-strategy.md`](./automation-locator-strategy.md) com tabela comparativa de *locators*, cenário negativo de login escrito em Gherkin e exemplo comentado de script E2E com Playwright.
