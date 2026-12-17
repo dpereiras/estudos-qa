@@ -144,3 +144,9 @@ O caminho que uma inconsistência percorre desde a descoberta até a resolução
 ## Dias 11 e 12 — Estratégia de Automação, Seletores, BDD/Gherkin e Estrutura E2E
 * **Conceitos estudados:** Escolha de seletores resilientes (`data-testid`, `id`, semântica vs. XPath/CSS frágeis), asserções, combate a *Flaky Tests*, sintaxe Gherkin (`Dado / Quando / Então`) e estrutura de scripts E2E no padrão AAA (*Arrange, Act, Assert*).
 * **Prática aplicada:** Criação do guia [`automation-locator-strategy.md`](./automation-locator-strategy.md) com tabela comparativa de *locators*, cenário negativo de login escrito em Gherkin e exemplo comentado de script E2E com Playwright.
+
+---
+
+## Dias 13 e 14 — SQL Básico, Git/GitHub e Fluxo Ágil (Scrum / Kanban)
+* **Conceitos estudados:** Estrutura relacional (`PK`, `FK`), consultas SQL de leitura para validação de dados (`SELECT`, `WHERE`, `AND/OR`, `ORDER BY`, `COUNT`), fluxo básico de Git/GitHub (`branch`, `commit`, `PR`) e diferenças práticas entre Scrum e Kanban.
+* **Prática aplicada:** Criação do guia [`sql-and-git-for-qa.md`](./sql-and-git-for-qa.md) com exemplos de queries SQL voltadas para testes e resumo dos comandos essenciais de terminal e metodologias ágeis.
