@@ -150,3 +150,16 @@ O caminho que uma inconsistência percorre desde a descoberta até a resolução
 ## Dias 13 e 14 — SQL Básico, Git/GitHub e Fluxo Ágil (Scrum / Kanban)
 * **Conceitos estudados:** Estrutura relacional (`PK`, `FK`), consultas SQL de leitura para validação de dados (`SELECT`, `WHERE`, `AND/OR`, `ORDER BY`, `COUNT`), fluxo básico de Git/GitHub (`branch`, `commit`, `PR`) e diferenças práticas entre Scrum e Kanban.
 * **Prática aplicada:** Criação do guia [`sql-and-git-for-qa.md`](./sql-and-git-for-qa.md) com exemplos de queries SQL voltadas para testes e resumo dos comandos essenciais de terminal e metodologias ágeis.
+
+---
+
+## Dia 15 — Revisão e Fechamento da Semana 3
+* **Conceitos revisados:** Estratégia de seletores resilientes (`data-testid`), estrutura BDD/Gherkin (*Given / When / Then*), consultas SQL de validação, versionamento com Git/GitHub (*branch* e *Pull Request*) e fluxos ágeis Scrum e Kanban.
+* **Prática aplicada:** Resolução de revisão técnica simulando entrevista de QA Júnior e consolidação do Resumo da Semana 3 no portfólio `estudos-qa`.
+
+---
+
+## Resumo da Semana 3
+* **Estratégia de Automação e BDD:** Escolha de seletores resilientes (`data-testid`, `id`, semântica), combate a *Flaky Tests*, cenários em Gherkin (`Dado / Quando / Então`) e estrutura de scripts E2E no padrão AAA (*Arrange, Act, Assert*).
+* **Banco de Dados e SQL para QA:** Conceitos relacionais (`PK`, `FK`) e consultas de leitura (`SELECT`, `WHERE`, `AND/OR`, `ORDER BY`, `COUNT(*)`) para validar persistência e detectar duplicidades.
+* **Git/GitHub e Fluxo Ágil:** Comandos essenciais de versionamento (`clone`, `status`, `add`, `commit`, `push`) e atuação do QA nos fluxos Scrum e Kanban.
