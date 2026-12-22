@@ -169,3 +169,8 @@ O caminho que uma inconsistência percorre desde a descoberta até a resolução
 ###  Dia 16 — Primeiros Passos com Playwright 
 * **Conceitos estudados:** Arquitetura do Playwright (*Browser*, *Browser Context*, *Page*), *auto-waiting*, *locators* semânticos (`getByRole`, `getByLabel`, `getByTestId`), asserções *web-first*, uso de `await` em JavaScript assíncrono e estrutura do projeto (`tests/`, `playwright.config.js`, `package.json`).
 * **Prática aplicada:** Inicialização do projeto `playwright-estudos` com JavaScript no VS Code, resolução da política de execução do PowerShell no Windows, execução do teste de exemplo em modo `--headed` e inspeção do relatório visual HTML via `npx playwright show-report`.
+
+
+###  Dia 17 — Primeiro Teste E2E do Zero com Playwright
+* **Conceitos estudados:** Estrutura de testes no Playwright (`test`, `async/await`, fixture `page`), *locators* semânticos e acessíveis (`getByRole`, `getByLabel`) e asserções *web-first* (`expect` com `toHaveURL` e `toBeVisible`).
+* **Prática aplicada:** Criação do arquivo `tests/login.spec.js` no projeto `playwright-estudos` seguindo o padrão AAA (*Arrange, Act, Assert*), automatizando o fluxo de login válido no ambiente de testes *The Internet (Herokuapp)* e executando com sucesso em modo `--headed`.
